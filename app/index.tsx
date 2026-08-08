@@ -4,17 +4,10 @@ import { StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
-    <View style={styles.container}>
-      <Text>LISTAHAN ng utang </Text>
-      <Link href="/about">About screen</Link>
+    <View className="flex-1 items-center justify-center bg-red-200">
+      <Text className="text-2xl font-bold text-blue-500">
+        Welcome to Nativewind!
+      </Text>
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-});
